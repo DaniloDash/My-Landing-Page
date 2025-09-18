@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Danilo Seehaber | Portfólio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="antialiased">
+    <canvas id="matrix-canvas"></canvas>
+
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <div class="cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <div class="main-container">
+        <div class="container mx-auto px-6 py-8">
+            <header class="fixed top-0 left-0 right-0 z-50 glass-effect border-b border-purple-800/20">
+                <div class="container mx-auto flex justify-between items-center p-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-purple-400 neon-text-primary"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <line x1="12" y1="15" x2="12" y2="21" stroke-width="1"></line>
+                        <line x1="12" y1="9" x2="12" y2="3" stroke-width="1"></line>
+                        <line x1="15" y1="12" x2="21" y2="12" stroke-width="1"></line>
+                        <line x1="9" y1="12" x2="3" y2="12" stroke-width="1"></line>
+                    </svg>
+                    <nav class="hidden md:flex space-x-8 font-jetbrains">
+                        <a href="#about" class="hover:text-purple-400 transition-colors duration-300">Sobre</a>
+                        <a href="#skills" class="hover:text-purple-400 transition-colors duration-300">Competências</a>
+                        <a href="#projects" class="hover:text-purple-400 transition-colors duration-300">Projetos</a>
+                        <a href="#Orion" class="hover:text-purple-400 transition-colors duration-300">Orion</a>
+                        <a href="#contact" class="hover:text-purple-400 transition-colors duration-300">Contato</a>
+                    </nav>
+                </div>
+            </header>
+
+            <main class="pt-24">
+                <section id="home" class="flex flex-col items-center justify-center min-h-[80vh] text-center fade-up">
+                    <div class="w-full">
+                        <h1 class="text-5xl md:text-7xl font-jetbrains font-bold mb-4 glitch-text"
+                            data-text="Danilo Seehaber">
+                            <span class="neon-text-primary">Danilo</span> <span class="neon-text-red">Seehaber</span>
+                        </h1>
+                        <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">Estudante de Estatística |
+                            Foco em Tech Support, Análise de Dados, Web</p>
+                        <div class="flex items-center justify-center gap-6 text-3xl">
+                            <a href="https://www.linkedin.com/in/danilo-seehaber-5608b7266/" target="_blank"
+                                class="text-gray-400 hover:text-purple-400 hover:scale-110 transition-all duration-300"><i
+                                    class="fab fa-linkedin"></i></a>
+                            <a href="https://github.com/danilodash" target="_blank"
+                                class="text-gray-400 hover:text-purple-400 hover:scale-110 transition-all duration-300"><i
+                                    class="fab fa-github"></i></a>
+                            <a href="mailto:danilo.honorio@ufu.br"
+                                class="text-gray-400 hover:text-purple-400 hover:scale-110 transition-all duration-300"><i
+                                    class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </section>
+                <!-- (Sobre Mim, Competências, Projetos, Orion, Contato) ... -->
+            </main>
+        </div>
+    </div>
+
+    <div id="scroll-arrow" class="scroll-arrow">
+        <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+        </svg>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
